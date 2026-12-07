@@ -1,0 +1,7 @@
+[
+  { "nome": "Projeto-Poo", "dominios": ["java", "dados"], "tecnologias": ["Java", "PostgreSQL"], "descricao": "Histórico de vacinação de pets e lembretes, em Java e PostgreSQL.", "url": "https://github.com/MelissaMacedo/Projeto-Poo" },
+  { "nome": "homepage-menu", "dominios": ["interfaces"], "tecnologias": ["HTML", "CSS", "JavaScript"], "descricao": "Homepage do site gestão na web, gerido por Gilberto Artur. HTML, CSS e JavaScript.", "url": "https://github.com/MelissaMacedo/homepage-menu" },
+  { "nome": "Card-NFT", "dominios": ["interfaces"], "tecnologias": ["HTML", "CSS"], "descricao": "Cartão NFT do Frontend Mentor, em HTML e CSS.", "url": "https://github.com/MelissaMacedo/Card-NFT" },
+  { "nome": "Projeto-Frontend-Mentor", "dominios": ["interfaces"], "tecnologias": [], "descricao": "Primeiro projeto de página para web.", "url": "https://github.com/MelissaMacedo/Projeto-Frontend-Mentor" },
+  { "nome": "pagina-login", "dominios": ["interfaces"], "tecnologias": [], "descricao": "Página de login.", "url": "https://github.com/MelissaMacedo/pagina-login" }
+]

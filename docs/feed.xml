@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Caderno · Melissa Macedo</title>
+    <link>https://melissamacedo.github.io/</link>
+    <description>Notas de estudo e projetos de Melissa Macedo.</description>
+    <language>pt-BR</language>
+    <item>
+      <title>Como anotar neste caderno</title>
+      <link>https://melissamacedo.github.io/nota.html</link>
+      <guid>https://melissamacedo.github.io/nota.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Domínio, tipo, pastas e a ordem das seis seções. É o método, não uma nota de estudo.</description>
+    </item>
+  </channel>
+</rss>

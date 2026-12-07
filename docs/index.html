@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fafafe">
+  <meta name="description" content="Caderno técnico de Melissa Macedo — Engenheira de dados / Salesforce Analyst. Stack em Python, Apex, Spark, Airflow/Astro, Google Cloud Platform e Google BigQuery, além de projetos públicos e anotações de estudo.">
+  <title>Caderno · Melissa Macedo</title>
+  <link rel="canonical" href="https://melissamacedo.github.io/">
+  <link rel="icon" href="marca.svg?v=3" type="image/svg+xml">
+  <link rel="preload" href="fontes/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontes/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontes/inter-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css?v=3">
+  <link rel="alternate" type="application/rss+xml" title="Caderno · Melissa Macedo" href="feed.xml">
+</head>
+<body class="page-blog" id="topo">
+  <a class="skip-link" href="#inicio">Ir para o conteúdo principal</a>
+
+  <header class="nav-wrap">
+    <div class="wrap nav-pill">
+      <a class="brand" href="index.html" aria-current="page">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>Caderno</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal" data-nav-links>
+        <a href="#assuntos" data-nav-section="assuntos">Assuntos</a>
+        <a href="#notas" data-nav-section="notas">Notas</a>
+        <a href="#projetos" data-nav-section="projetos">Projetos</a>
+        <a href="#documentos" data-nav-section="documentos">Documentos</a>
+        <a href="https://github.com/MelissaMacedo" target="_blank" rel="noopener noreferrer">
+          Perfil
+          <svg class="nav-ext-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </nav>
+
+      <div class="nav-side">
+        <span class="locale-badge" aria-label="Idioma português do Brasil">PT-BR</span>
+        <button class="nav-toggle" type="button" data-menu aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu de navegação">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav id="menu-mobile" class="nav-drawer" aria-label="Navegação mobile" data-drawer hidden>
+        <a href="#assuntos" data-nav-section="assuntos">Assuntos</a>
+        <a href="#notas" data-nav-section="notas">Notas</a>
+        <a href="#projetos" data-nav-section="projetos">Projetos</a>
+        <a href="#documentos" data-nav-section="documentos">Documentos</a>
+        <a href="https://github.com/MelissaMacedo" target="_blank" rel="noopener noreferrer">
+          Perfil no GitHub
+          <svg class="nav-ext-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <p class="kicker">Engenheira de dados / Salesforce Analyst</p>
+        <h1>Melissa Macedo</h1>
+        <p class="lede">Engenheira de dados. Transformo dados em informações confiáveis. Neste caderno técnico reúno projetos públicos e anotações de estudo para consultar depois.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projetos">
+            Ver projetos
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn-secondary" href="nota.html">Ler a primeira nota</a>
+        </div>
+      </div>
+
+      <aside class="map-card" aria-label="Mapa de assuntos">
+        <div class="map-head">
+          <span class="map-head-accent">Mapa de assuntos</span>
+          <span>Navegação</span>
+        </div>
+
+        <div class="map-core">
+          <span class="map-core-mark" aria-hidden="true">C</span>
+          <strong>Caderno</strong>
+          <small>Notas · Projetos · Documentos</small>
+        </div>
+
+        <div class="map-nodes" role="group" aria-label="Filtrar por assunto">
+          <button class="map-node" type="button" data-domain-trigger="java" data-scroll-target="projetos" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            <span>Java</span>
+            <span class="map-node-count" data-count-domain="java">1</span>
+          </button>
+
+          <button class="map-node" type="button" data-domain-trigger="interfaces" data-scroll-target="projetos" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="14" x="3" y="4" rx="2"/><path d="M3 9h18"/><path d="M9 18v2"/><path d="M15 18v2"/></svg>
+            <span>Interfaces</span>
+            <span class="map-node-count" data-count-domain="interfaces">4</span>
+          </button>
+
+          <button class="map-node" type="button" data-domain-trigger="dados" data-scroll-target="projetos" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+            <span>Dados</span>
+            <span class="map-node-count" data-count-domain="dados">1</span>
+          </button>
+
+          <button class="map-node" type="button" data-domain-trigger="caderno" data-scroll-target="notas" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+            <span>Caderno</span>
+            <span class="map-node-count" data-count-domain="caderno">1</span>
+          </button>
+        </div>
+
+        <p class="map-caption">Clique em um assunto para filtrar projetos e notas.</p>
+      </aside>
+    </div>
+
+    <section class="wrap overview-band" aria-labelledby="publicado-titulo">
+      <div class="overview-heading">
+        <p class="kicker">Visão geral</p>
+        <h2 id="publicado-titulo">Perfil, stack e caderno</h2>
+        <p>Atuação em engenharia de dados e análise Salesforce. Os repositórios públicos reúnem programas em Java com PostgreSQL e páginas em HTML, CSS e JavaScript, junto com as notas do caderno.</p>
+      </div>
+
+      <dl class="facts-list">
+        <div>
+          <dt>Atuação</dt>
+          <dd>Engenheira de dados / Salesforce Analyst</dd>
+        </div>
+        <div>
+          <dt>Stack principal</dt>
+          <dd>Python, Apex, Spark, Airflow/Astro, Google Cloud Platform e Google BigQuery</dd>
+        </div>
+        <div>
+          <dt>Organização</dt>
+          <dd>Notas em <code>conteudo/</code> e site publicado em <code>docs/</code>.</dd>
+        </div>
+      </dl>
+
+      <div class="overview-stack">
+        <div class="stack-group">
+          <div class="stack-header">
+            <h3 class="stack-label">Stack principal</h3>
+            <p class="stack-hint">Engenharia de dados &amp; ecossistema Salesforce</p>
+          </div>
+          <ul class="tech-chips" role="list">
+            <li><span class="tech-chip tech-chip-static"><span class="tech-dot dot-python" aria-hidden="true"></span>Python</span></li>
+            <li><span class="tech-chip tech-chip-static"><span class="tech-dot dot-apex" aria-hidden="true"></span>Apex</span></li>
+            <li><span class="tech-chip tech-chip-static"><span class="tech-dot dot-spark" aria-hidden="true"></span>Spark</span></li>
+            <li><span class="tech-chip tech-chip-static"><span class="tech-dot dot-airflow" aria-hidden="true"></span>Airflow/Astro</span></li>
+            <li><span class="tech-chip tech-chip-static"><span class="tech-dot dot-gcp" aria-hidden="true"></span>Google Cloud Platform</span></li>
+            <li><span class="tech-chip tech-chip-static"><span class="tech-dot dot-bigquery" aria-hidden="true"></span>Google BigQuery</span></li>
+          </ul>
+        </div>
+
+        <div class="stack-group">
+          <div class="stack-header">
+            <h3 class="stack-label">Tecnologias dos repositórios</h3>
+            <p class="stack-hint">Clique em uma tecnologia para filtrar os cinco projetos publicados.</p>
+          </div>
+          <ul class="tech-chips" role="list">
+            <li><button class="tech-chip" type="button" data-tech-trigger="Java" aria-pressed="false"><span class="tech-dot dot-java" aria-hidden="true"></span>Java</button></li>
+            <li><button class="tech-chip" type="button" data-tech-trigger="PostgreSQL" aria-pressed="false"><span class="tech-dot dot-pg" aria-hidden="true"></span>PostgreSQL</button></li>
+            <li><button class="tech-chip" type="button" data-tech-trigger="HTML" aria-pressed="false"><span class="tech-dot dot-html" aria-hidden="true"></span>HTML</button></li>
+            <li><button class="tech-chip" type="button" data-tech-trigger="CSS" aria-pressed="false"><span class="tech-dot dot-css" aria-hidden="true"></span>CSS</button></li>
+            <li><button class="tech-chip" type="button" data-tech-trigger="JavaScript" aria-pressed="false"><span class="tech-dot dot-js" aria-hidden="true"></span>JavaScript</button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="assuntos" aria-labelledby="assuntos-titulo">
+      <div class="section-header">
+        <div class="section-header-copy">
+          <p class="kicker">Assuntos</p>
+          <h2 id="assuntos-titulo">Quatro domínios</h2>
+          <p class="section-copy">Cada nota e cada repositório pertence a um domínio. Selecione um cartão para filtrar o caderno por assunto.</p>
+        </div>
+        <button class="btn btn-ghost" type="button" data-clear-filters hidden>Limpar filtro</button>
+      </div>
+
+      <div class="domains-grid" role="group" aria-label="Domínios do caderno">
+        <button class="domain-card" type="button" id="java" data-domain-trigger="java" aria-pressed="false">
+          <span class="domain-top">
+            <span class="domain-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </span>
+            <span class="domain-badge" data-domain-summary="java">1 projeto</span>
+          </span>
+          <span class="domain-slug">java</span>
+          <h3>Java</h3>
+          <p>Programas em Java. O repositório público desta área é o Projeto-Poo, com histórico de vacinação de pets e lembretes.</p>
+          <span class="domain-foot" data-domain-action="java">Filtrar por Java →</span>
+        </button>
+
+        <button class="domain-card" type="button" id="interfaces" data-domain-trigger="interfaces" aria-pressed="false">
+          <span class="domain-top">
+            <span class="domain-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="4" rx="2"/><path d="M3 9h18"/><path d="M9 18v2"/><path d="M15 18v2"/></svg>
+            </span>
+            <span class="domain-badge" data-domain-summary="interfaces">4 projetos</span>
+          </span>
+          <span class="domain-slug">interfaces</span>
+          <h3>Interfaces</h3>
+          <p>A homepage Gestão na Web, o cartão NFT, a primeira página para web e a página de login.</p>
+          <span class="domain-foot" data-domain-action="interfaces">Filtrar por Interfaces →</span>
+        </button>
+
+        <button class="domain-card" type="button" id="dados" data-domain-trigger="dados" aria-pressed="false">
+          <span class="domain-top">
+            <span class="domain-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+            </span>
+            <span class="domain-badge" data-domain-summary="dados">1 projeto</span>
+          </span>
+          <span class="domain-slug">dados</span>
+          <h3>Dados</h3>
+          <p>Modelagem e persistência de dados — com PostgreSQL aplicado no Projeto-Poo para o histórico de vacinação e lembretes.</p>
+          <span class="domain-foot" data-domain-action="dados">Filtrar por Dados →</span>
+        </button>
+
+        <button class="domain-card" type="button" id="caderno" data-domain-trigger="caderno" aria-pressed="false">
+          <span class="domain-top">
+            <span class="domain-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+            </span>
+            <span class="domain-badge" data-domain-summary="caderno">1 nota</span>
+          </span>
+          <span class="domain-slug">caderno</span>
+          <h3>Caderno</h3>
+          <p>O método de anotação. A nota publicada explica como uma nota entra no site e segue as seis seções obrigatórias.</p>
+          <span class="domain-foot" data-domain-action="caderno">Filtrar por Caderno →</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="wrap section-bordered" aria-labelledby="formato-titulo">
+      <p class="kicker">Formato editorial</p>
+      <h2 id="formato-titulo">Três passos para ler a nota</h2>
+      <p class="section-copy">Escrever pede seis seções, sempre na mesma ordem. Os três passos agrupam essa leitura do problema até o resultado.</p>
+
+      <ol class="steps-list">
+        <li class="step-item">
+          <span class="step-num">01</span>
+          <div>
+            <h3>Contexto</h3>
+            <p>Contexto e problema. Objetivo e restrições.</p>
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num">02</span>
+          <div>
+            <h3>Decisões</h3>
+            <p>Arquitetura e decisões registradas com clareza.</p>
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num">03</span>
+          <div>
+            <h3>Depois do código</h3>
+            <p>Implementação e evidências. Operação e riscos. Resultado e próximos passos.</p>
+          </div>
+        </li>
+      </ol>
+
+      <a class="inline-link" href="nota.html">
+        Ler a nota de método completa
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </section>
+
+    <section class="wrap section-bordered" id="notas" aria-labelledby="notas-titulo">
+      <div class="section-header">
+        <div class="section-header-copy">
+          <p class="kicker">Notas</p>
+          <h2 id="notas-titulo">O que já está escrito</h2>
+          <p class="section-copy">Anotações publicadas a partir de <code>conteudo/posts/</code>. Novas notas aparecem automaticamente ao atualizar o catálogo.</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-pills" role="group" aria-label="Filtrar notas por domínio">
+          <button class="filter-pill" type="button" data-domain-trigger="todos" aria-pressed="true">Todos</button>
+          <button class="filter-pill" type="button" data-domain-trigger="java" aria-pressed="false">Java</button>
+          <button class="filter-pill" type="button" data-domain-trigger="interfaces" aria-pressed="false">Interfaces</button>
+          <button class="filter-pill" type="button" data-domain-trigger="dados" aria-pressed="false">Dados</button>
+          <button class="filter-pill" type="button" data-domain-trigger="caderno" aria-pressed="false">Caderno</button>
+        </div>
+
+        <div class="search-box">
+          <label class="sr-only" for="busca-notas">Buscar nas notas</label>
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="busca-notas" class="search-input" type="search" name="busca" autocomplete="off" placeholder="Buscar nas notas…" data-notes-search>
+          <button class="search-clear" type="button" aria-label="Limpar busca" data-search-clear hidden>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-status" aria-live="polite" data-notes-status>
+        <span>Exibindo <strong>1 nota</strong> publicada.</span>
+      </div>
+
+      <div class="entries-list" data-notes-list>
+        <a class="entry-card" href="nota.html">
+          <div class="entry-meta">
+            <span class="tag tag-domain">caderno</span>
+            <span class="tag tag-type">article</span>
+            <time datetime="2026-12-01">1 de dez. de 2026</time>
+          </div>
+          <h3>Como anotar neste caderno</h3>
+          <p>Domínio, tipo, pastas e a ordem das seis seções. É o método, não uma nota de estudo.</p>
+          <span class="entry-action">
+            Abrir nota
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap section-bordered" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="section-header">
+        <div class="section-header-copy">
+          <p class="kicker">Projetos</p>
+          <h2 id="projetos-titulo">Cinco repositórios públicos</h2>
+          <p class="section-copy">Projetos publicados no GitHub e organizados por domínio e tecnologia.</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-pills" role="group" aria-label="Filtrar projetos por domínio">
+          <button class="filter-pill" type="button" data-domain-trigger="todos" aria-pressed="true">Todos</button>
+          <button class="filter-pill" type="button" data-domain-trigger="java" aria-pressed="false">Java</button>
+          <button class="filter-pill" type="button" data-domain-trigger="interfaces" aria-pressed="false">Interfaces</button>
+          <button class="filter-pill" type="button" data-domain-trigger="dados" aria-pressed="false">Dados</button>
+        </div>
+        <button class="btn btn-ghost" type="button" data-clear-filters hidden>Limpar filtro</button>
+      </div>
+
+      <div class="filter-status" aria-live="polite" data-projects-status>
+        <span>Exibindo <strong>5 de 5</strong> projetos públicos.</span>
+      </div>
+
+      <div class="projects-grid" data-projects-list>
+        <article class="project-card">
+          <div class="project-tags">
+            <span class="tag tag-domain">java</span>
+            <span class="tag tag-domain">dados</span>
+            <span class="tag tag-tech">Java</span>
+            <span class="tag tag-tech">PostgreSQL</span>
+          </div>
+          <h3>Projeto-Poo</h3>
+          <p>Histórico de vacinação de pets e lembretes, em Java e PostgreSQL.</p>
+          <a class="project-link" href="https://github.com/MelissaMacedo/Projeto-Poo" target="_blank" rel="noopener noreferrer">
+            Abrir no GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tags">
+            <span class="tag tag-domain">interfaces</span>
+            <span class="tag tag-tech">HTML</span>
+            <span class="tag tag-tech">CSS</span>
+            <span class="tag tag-tech">JavaScript</span>
+          </div>
+          <h3>homepage-menu</h3>
+          <p>Homepage do site gestão na web, gerido por Gilberto Artur. HTML, CSS e JavaScript.</p>
+          <a class="project-link" href="https://github.com/MelissaMacedo/homepage-menu" target="_blank" rel="noopener noreferrer">
+            Abrir no GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tags">
+            <span class="tag tag-domain">interfaces</span>
+            <span class="tag tag-tech">HTML</span>
+            <span class="tag tag-tech">CSS</span>
+          </div>
+          <h3>Card-NFT</h3>
+          <p>Cartão NFT do Frontend Mentor, em HTML e CSS.</p>
+          <a class="project-link" href="https://github.com/MelissaMacedo/Card-NFT" target="_blank" rel="noopener noreferrer">
+            Abrir no GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tags">
+            <span class="tag tag-domain">interfaces</span>
+          </div>
+          <h3>Projeto-Frontend-Mentor</h3>
+          <p>Primeiro projeto de página para web.</p>
+          <a class="project-link" href="https://github.com/MelissaMacedo/Projeto-Frontend-Mentor" target="_blank" rel="noopener noreferrer">
+            Abrir no GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tags">
+            <span class="tag tag-domain">interfaces</span>
+          </div>
+          <h3>pagina-login</h3>
+          <p>Página de login.</p>
+          <a class="project-link" href="https://github.com/MelissaMacedo/pagina-login" target="_blank" rel="noopener noreferrer">
+            Abrir no GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section-bordered" id="documentos" aria-labelledby="documentos-titulo">
+      <p class="kicker">Documentos</p>
+      <div class="empty-state">
+        <span class="empty-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </span>
+        <div class="empty-body">
+          <h2 id="documentos-titulo">Nenhum documento publicado ainda</h2>
+          <p>A pasta <code>conteudo/documents/</code> já faz parte do modelo do caderno. Ainda não há arquivo publicado aqui — quando novos materiais forem adicionados, eles aparecerão nesta seção.</p>
+          <div class="empty-actions">
+            <a class="inline-link" style="margin-top: 0;" href="nota.html">
+              Entender a estrutura do caderno
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">
+        <span class="brand-mark" aria-hidden="true" style="width: 1.45rem; height: 1.45rem; font-size: 0.78rem;">C</span>
+        Melissa Macedo · Caderno
+      </span>
+      <span>Conteúdo em <code>conteudo/</code> · site em <code>docs/</code></span>
+      <div class="footer-links">
+        <a href="#topo">Voltar ao topo ↑</a>
+        <a href="https://github.com/MelissaMacedo" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=3" defer></script>
+</body>
+</html>

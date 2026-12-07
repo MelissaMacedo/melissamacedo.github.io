@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fafafe">
+  <meta name="description" content="Nota de método do caderno de Melissa Macedo: domínio, tipo, organização das pastas e ordem das seis seções obrigatórias.">
+  <title>Como anotar neste caderno · Melissa Macedo</title>
+  <link rel="canonical" href="https://melissamacedo.github.io/nota.html">
+  <link rel="icon" href="marca.svg?v=3" type="image/svg+xml">
+  <link rel="preload" href="fontes/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontes/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontes/inter-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css?v=3">
+  <link rel="alternate" type="application/rss+xml" title="Caderno · Melissa Macedo" href="feed.xml">
+</head>
+<body class="page-blog" id="topo">
+  <div class="reading-progress" aria-hidden="true">
+    <div class="reading-progress-bar" data-reading-progress></div>
+  </div>
+
+  <a class="skip-link" href="#nota">Ir para o conteúdo da nota</a>
+
+  <header class="nav-wrap">
+    <div class="wrap nav-pill">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>Caderno</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="index.html#assuntos">Assuntos</a>
+        <a href="index.html#notas" aria-current="page">Notas</a>
+        <a href="index.html#projetos">Projetos</a>
+        <a href="index.html#documentos">Documentos</a>
+        <a href="https://github.com/MelissaMacedo" target="_blank" rel="noopener noreferrer">
+          Perfil
+          <svg class="nav-ext-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </nav>
+
+      <div class="nav-side">
+        <span class="locale-badge" aria-label="Idioma português do Brasil">PT-BR</span>
+        <button class="nav-toggle" type="button" data-menu aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu de navegação">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav id="menu-mobile" class="nav-drawer" aria-label="Navegação mobile" data-drawer hidden>
+        <a href="index.html#assuntos">Assuntos</a>
+        <a href="index.html#notas" aria-current="page">Notas</a>
+        <a href="index.html#projetos">Projetos</a>
+        <a href="index.html#documentos">Documentos</a>
+        <a href="https://github.com/MelissaMacedo" target="_blank" rel="noopener noreferrer">
+          Perfil no GitHub
+          <svg class="nav-ext-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap note-crumb">
+    <a class="back-link" href="index.html#notas">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+      Voltar ao caderno
+    </a>
+  </div>
+
+  <main class="wrap note-layout" id="nota">
+    <aside class="note-toc" aria-label="Sumário da nota">
+      <div class="toc-card">
+        <p class="toc-title">Seis seções</p>
+        <ol class="toc-list" data-toc-links>
+          <li><a href="#contexto" class="is-active" aria-current="location"><span>01</span> Contexto e problema</a></li>
+          <li><a href="#objetivo"><span>02</span> Objetivo e restrições</a></li>
+          <li><a href="#arquitetura"><span>03</span> Arquitetura e decisões</a></li>
+          <li><a href="#implementacao"><span>04</span> Implementação e evidências</a></li>
+          <li><a href="#operacao"><span>05</span> Operação e riscos</a></li>
+          <li><a href="#resultado"><span>06</span> Resultado e próximos passos</a></li>
+        </ol>
+      </div>
+
+      <button class="btn btn-secondary toc-top-btn" type="button" data-scroll-top>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+        Voltar ao topo
+      </button>
+    </aside>
+
+    <article class="note-article" data-note-article>
+      <header class="note-head">
+        <div class="note-meta-row">
+          <span class="tag tag-domain" data-note-domain>caderno</span>
+          <span class="tag tag-type" data-note-type>article</span>
+          <time datetime="2026-12-01" data-note-date>1 de dezembro de 2026</time>
+          <span aria-hidden="true">·</span>
+          <span>2 min de leitura</span>
+        </div>
+        <h1 data-note-title>Como anotar neste caderno</h1>
+        <p class="lede" data-note-summary>Nota de método. Diz o domínio, o tipo e a ordem para uma nota entrar no site. Não é um estudo de Java, de interface nem de dados.</p>
+      </header>
+
+      <section class="note-section" id="contexto" data-toc-section="contexto">
+        <span class="note-section-label">Seção 01</span>
+        <h2>Contexto e problema</h2>
+        <p>Os repositórios públicos guardam o programa ou a página pronta. O que eu preciso reler depois — qual era o problema, o que eu não podia ignorar, o que escolhi — se perde se ficar só na cabeça. Esta nota existe para esse retorno ter um lugar.</p>
+      </section>
+
+      <section class="note-section" id="objetivo" data-toc-section="objetivo">
+        <span class="note-section-label">Seção 02</span>
+        <h2>Objetivo e restrições</h2>
+        <p>Toda nota publicada declara um domínio e um tipo. Os domínios são <code>java</code>, <code>interfaces</code>, <code>dados</code> e <code>caderno</code>. Os tipos são <code>article</code>, <code>decision</code>, <code>experiment</code> e <code>runbook</code>. Esta aqui é <code>caderno</code> / <code>article</code>. Não publico estudo de um assunto que eu ainda não escrevi.</p>
+      </section>
+
+      <section class="note-section" id="arquitetura" data-toc-section="arquitetura">
+        <span class="note-section-label">Seção 03</span>
+        <h2>Arquitetura e decisões</h2>
+        <p>O texto-fonte mora em <code>conteudo/</code>, nas pastas <code>posts/</code>, <code>projects/</code> e <code>documents/</code>. O site estático é o que sai em <code>docs/</code>. Uma nota só entra no site quando está publicada e quando as seis seções aparecem nesta ordem, sem pular e sem trocar.</p>
+      </section>
+
+      <section class="note-section" id="implementacao" data-toc-section="implementacao">
+        <span class="note-section-label">Seção 04</span>
+        <h2>Implementação e evidências</h2>
+        <p>A ordem é: Contexto e problema, Objetivo e restrições, Arquitetura e decisões, Implementação e evidências, Operação e riscos, Resultado e próximos passos. Hoje o acervo tem esta nota e cinco cartões, um para cada repositório público. <code>documents/</code> não tem arquivo.</p>
+      </section>
+
+      <section class="note-section" id="operacao" data-toc-section="operacao">
+        <span class="note-section-label">Seção 05</span>
+        <h2>Operação e riscos</h2>
+        <p>O risco é tratar o formato como se fosse conteúdo: inventar uma nota de Java, de interface ou de dados que eu não escrevi. Outro risco é copiar a apresentação de outro caderno junto com a biografia de outra pessoa. Repositório sem código publicado não ganha cartão.</p>
+      </section>
+
+      <section class="note-section" id="resultado" data-toc-section="resultado">
+        <span class="note-section-label">Seção 06</span>
+        <h2>Resultado e próximos passos</h2>
+        <p>O caderno abre com esta nota, os cinco projetos e a seção de documentos vazia. A próxima nota só entra com um texto meu, num domínio real, com as mesmas seis seções.</p>
+      </section>
+
+      <nav class="note-footer-nav" aria-label="Navegação ao final da nota">
+        <a class="btn btn-secondary" href="index.html#notas">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+          Voltar ao caderno
+        </a>
+        <button class="btn btn-ghost" type="button" data-scroll-top>Voltar ao topo ↑</button>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">
+        <span class="brand-mark" aria-hidden="true" style="width: 1.45rem; height: 1.45rem; font-size: 0.78rem;">C</span>
+        Melissa Macedo · Caderno
+      </span>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="index.html#projetos">Projetos</a>
+        <a href="https://github.com/MelissaMacedo" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=3" defer></script>
+</body>
+</html>
